@@ -24,4 +24,4 @@ first: it records decisions already made. Don't revisit them unless I ask.
 
 ## Keep up to date
 - When we settle a decision, add it to CONTEXT.md with the date and the reason.
-- When a public skill is added, renamed or removed, update the list in README.md (one line each).
+- When a public skill is added, renamed or removed, update README.md: the Skills table (one row each), the `skills-N` badge count, its own short section, Install and Credits.
